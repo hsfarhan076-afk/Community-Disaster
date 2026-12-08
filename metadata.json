@@ -1,0 +1,6 @@
+{
+  "name": "Community Disaster Preparedness and Emergency Information System",
+  "description": "An integrated community disaster preparedness and emergency information system developed under the VTU Social Connect & Responsibility (SCR) initiative at Malnad College of Engineering, Hassan.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

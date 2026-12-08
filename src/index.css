@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-white: #ffffff;
+    --bg-sky-tint: #eefcf8;
+    --text-black: #0f172a;
+    --text-charcoal: #334155;
+    --text-muted: #64748b;
+    --accent-light-blue: #0284c7;
+    --accent-sky-soft: #e0f2fe;
+    --border-subtle: #e2e8f0;
+  }
+
+  body {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #ecfbf6;
+    background-image: url('/src/assets/images/aqua_mint_liquid_bg_1796743919595.jpg');
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: var(--text-black);
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Full-width section backgrounds referencing the uploaded soft aqua, mint green & light cyan liquid gradient */
+.liquid-section-bg {
+  position: relative;
+  background-color: #e6faf4;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(255, 255, 255, 0.16) 100%
+    ),
+    url('/src/assets/images/aqua_mint_liquid_bg_1796743919595.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.liquid-section-bg-soft {
+  position: relative;
+  background-color: #edfcf7;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(255, 255, 255, 0.20) 50%,
+      rgba(255, 255, 255, 0.28) 100%
+    ),
+    url('/src/assets/images/aqua_mint_liquid_bg_1796743919595.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* Light, neutral Leaflet map styling */
+.leaflet-container {
+  background: #f8fafc !important;
+  font-family: 'Manrope', sans-serif !important;
+}
+
+.leaflet-tile {
+  filter: saturate(35%) contrast(96%) brightness(102%);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: #64748b !important;
+  font-size: 11px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #0284c7 !important;
+}
